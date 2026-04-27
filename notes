@@ -1,0 +1,12 @@
+AI Security Risks
+Prompt Injection
+Jailbreak attacks
+Data leakage
+Model theft
+Insecure plugins/tools
+Basic Defenses
+Input filtering
+Output moderation
+Role separation
+Rate limiting
+Logging and monitoring
